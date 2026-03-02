@@ -1,0 +1,16 @@
+# Generated build outputs
+/build/
+/dist/
+/out/
+*.class
+
+# Local IDE settings
+/.idea/
+*.iml
+/nbproject/private/
+
+# Local tooling and operating system files
+/.codex-tmp/
+*.log
+.DS_Store
+Thumbs.db
